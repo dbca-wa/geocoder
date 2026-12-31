@@ -50,7 +50,7 @@ jobs:
           enable-cache: true
 
       - name: Install dependencies
-        run: uv sync --lock
+        run: uv sync --locked
 
       - name: Run tests
         run: uv run pytest --dburl $DATABASE_URL
