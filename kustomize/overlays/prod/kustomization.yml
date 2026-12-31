@@ -22,4 +22,4 @@ patches:
   - path: service_patch.yml
 images:
   - name: ghcr.io/dbca-wa/geocoder
-    newTag: 1.0.3
+    newTag: 1.0.4
